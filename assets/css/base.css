@@ -220,3 +220,8 @@ h1, h2, h3, h4 { font-family: var(--font-display, "Cinzel", serif); line-height:
 .lightbox img { max-width: min(1400px, 96vw); max-height: 90vh; width: auto; height: auto; border: 1px solid var(--border-strong); box-shadow: 0 30px 80px rgba(0,0,0,.7); }
 .lightbox__close { position: absolute; top: 22px; right: 28px; font-size: 2.6rem; line-height: 1; color: var(--fg); opacity: .7; transition: opacity .2s, transform .2s; }
 .lightbox__close:hover { opacity: 1; transform: scale(1.1); }
+
+/* ── Support buttons (Patreon / Buy Me a Coffee) ─────────────────── */
+.btn--patreon:hover { background:#ff424d; border-color:#ff424d; color:#fff; box-shadow:0 12px 30px -8px rgba(255,66,77,.5); }
+.btn--bmc:hover { background:#ffdd00; border-color:#ffdd00; color:#141414; box-shadow:0 12px 30px -8px rgba(255,221,0,.45); }
+.btn--patreon svg, .btn--bmc svg { width:1.05em; height:1.05em; }
