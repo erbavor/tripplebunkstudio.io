@@ -36,12 +36,14 @@
     radial-gradient(90% 70% at 50% 0%, rgba(200,169,81,.16), transparent 60%),
     linear-gradient(180deg, #100d07 0%, #08080a 60%);
 }
-.lhero__bg { position: absolute; inset: 0; opacity: .5;
-  background-image:
-    linear-gradient(rgba(200,169,81,.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(200,169,81,.07) 1px, transparent 1px);
-  background-size: 52px 52px;
-  mask-image: radial-gradient(80% 80% at 50% 30%, #000 20%, transparent 75%);
+.lhero__bg { position: absolute; inset: 0;
+  background: url("../img/loth/painting.jpg") 50% 30% / cover no-repeat;
+}
+.lhero__bg::after { content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(62% 52% at 50% 52%, rgba(8,8,10,.5), transparent 78%),
+    linear-gradient(180deg, rgba(8,8,10,.48) 0%, rgba(8,8,10,.72) 52%, rgba(8,8,10,.97) 100%),
+    radial-gradient(85% 75% at 50% 6%, rgba(200,169,81,.14), transparent 55%);
 }
 .lhero__rays { position: absolute; inset: -20% 0 auto 0; height: 80%;
   background: conic-gradient(from 180deg at 50% 0%, transparent 0deg, rgba(230,200,96,.10) 20deg, transparent 40deg, rgba(230,200,96,.08) 70deg, transparent 90deg, rgba(230,200,96,.10) 130deg, transparent 160deg);
@@ -192,12 +194,18 @@
 @media (max-width: 800px) { .mp { grid-template-columns: 1fr; gap: 32px; } }
 
 /* ── CTA ─────────────────────────────────────────────────────────── */
-.section--lcta { text-align: center; background:
-  radial-gradient(70% 120% at 50% 100%, rgba(200,169,81,.14), transparent 60%), var(--bg); }
+.section--lcta { text-align: center; position: relative; overflow: hidden; background:
+  linear-gradient(180deg, rgba(8,8,10,.74), rgba(8,8,10,.9)),
+  radial-gradient(70% 120% at 50% 100%, rgba(200,169,81,.18), transparent 60%),
+  url("../img/loth/painting-framed.jpg") 50% 26% / cover no-repeat,
+  var(--bg); }
+.section--lcta .wrap { position: relative; z-index: 1; }
 .section--lcta h2 { font-size: clamp(2.2rem, 6vw, 4.2rem); text-transform: uppercase;
   background: linear-gradient(180deg,#fff,#c8a951); -webkit-background-clip:text; background-clip:text; color:transparent; }
 .section--lcta p { color: var(--fg-dim); max-width: 50ch; margin: 18px auto 32px; }
 .section--lcta .lhero__cta { justify-content: center; }
+.lhero__credit { position: relative; z-index: 2; margin-top: 30px; font-family: var(--font-body); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-faint); }
+.lhero__credit strong { color: var(--accent); font-weight: 600; letter-spacing: .1em; }
 
 
 /* ── Default champion — Lumen Nati (arena / all non-RPG modes) ────── */

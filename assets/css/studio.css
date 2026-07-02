@@ -69,14 +69,14 @@
 .gamefeat__art--loth {
   display: grid; place-items: center;
   background:
-    radial-gradient(70% 70% at 50% 35%, rgba(200,169,81,.28), transparent 70%),
-    linear-gradient(160deg, #1a1608 0%, #0a0a0e 70%);
+    linear-gradient(160deg, rgba(26,22,8,.5) 0%, rgba(10,10,14,.8) 78%),
+    radial-gradient(70% 70% at 50% 35%, rgba(200,169,81,.22), transparent 70%),
+    url("../img/loth/painting.jpg") center / cover no-repeat,
+    #0a0a0e;
 }
 .gamefeat__art--loth::after {
   content: ""; position: absolute; inset: 0;
-  background-image: linear-gradient(rgba(200,169,81,.10) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(200,169,81,.10) 1px, transparent 1px);
-  background-size: 38px 38px; mask-image: radial-gradient(60% 60% at 50% 40%, #000, transparent 75%);
+  background: radial-gradient(62% 62% at 50% 45%, rgba(8,8,10,.34), transparent 72%);
 }
 .gamefeat__crest { width: 56%; max-width: 280px; position: relative; z-index: 1; filter: drop-shadow(0 10px 30px rgba(0,0,0,.6)); }
 .gamefeat__art--re { background-size: cover; background-position: center; }
