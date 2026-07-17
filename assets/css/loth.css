@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /* ===================================================================
-   Lord of the Halo — page theme
+   Lord of the Halo: page theme
    Halo-Infinite-style angular layout, reskinned to the game's own
    gold-on-black "SkyUI" palette (Cinzel + Jost, amber-gold accent).
    =================================================================== */
@@ -107,7 +107,7 @@
 .mode__meta a { color: var(--accent); }
 .mode__meta a:hover { color: var(--accent-2); }
 
-/* ── RPG — signature mode (flagship band) ────────────────────────── */
+/* ── RPG: signature mode (flagship band) ────────────────────────── */
 .section--rpg { background: radial-gradient(95% 130% at 50% 0%, #15120a, var(--bg) 62%); border-top: 1px solid var(--border); }
 .rpg { display: grid; grid-template-columns: 1.45fr 1fr; gap: 44px; align-items: start; }
 .rpg__lead { color: var(--fg-dim); font-size: 1.06rem; margin-bottom: 28px; }
@@ -208,7 +208,7 @@
 .lhero__credit strong { color: var(--accent); font-weight: 600; letter-spacing: .1em; }
 
 
-/* ── Default champion — Lumen Nati (arena / all non-RPG modes) ────── */
+/* ── Default champion: Lumen Nati (arena / all non-RPG modes) ────── */
 .section--lumen { background: radial-gradient(120% 90% at 82% 0%, rgba(200,169,81,.07), transparent 60%); }
 .lumen { display: grid; grid-template-columns: minmax(0,.8fr) 1fr; gap: clamp(24px,4vw,56px); align-items: center; margin-top: 30px; }
 .lumen__art { position: relative; border: 1px solid var(--border-strong); background: #0b0b0e; overflow: hidden; cursor: zoom-in; }

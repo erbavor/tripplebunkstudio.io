@@ -1,4 +1,4 @@
-/* Lord of the Halo — game-mode category filter */
+/* Lord of the Halo: game-mode category filter */
 (() => {
   "use strict";
   const buttons = document.querySelectorAll(".modefilter button");

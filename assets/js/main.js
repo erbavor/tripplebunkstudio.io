@@ -1,5 +1,5 @@
 /* ===================================================================
-   Tripple Bunk Studios — shared behaviour
+   Tripple Bunk Studios: shared behaviour
    Vanilla JS, no dependencies. Loaded by every page with `defer`.
    =================================================================== */
 (() => {

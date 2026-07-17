@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /* ===================================================================
-   Tripple Bunk Studios — shared base
+   Tripple Bunk Studios: shared base
    Reset + design tokens + nav + footer + utilities.
    Each page loads this first, then its own theme sheet which overrides
    the --token values so the nav/footer auto-theme per game.
@@ -85,7 +85,7 @@ h1, h2, h3, h4 { font-family: var(--font-display, "Cinzel", serif); line-height:
 .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -8px var(--accent); }
 .btn--ghost { background: transparent; color: var(--fg); border-color: var(--border-strong); }
 .btn--ghost:hover { border-color: var(--accent); color: var(--accent); box-shadow: none; }
-/* "Coming soon" — non-clickable placeholder (e.g. Steam page not live yet) */
+/* "Coming soon": non-clickable placeholder (e.g. Steam page not live yet) */
 .btn--soon { background: transparent; color: var(--fg-dim); border-color: var(--border); cursor: default; }
 .btn--soon:hover { transform: none; box-shadow: none; }
 .btn__tag {
@@ -195,6 +195,28 @@ h1, h2, h3, h4 { font-family: var(--font-display, "Cinzel", serif); line-height:
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ── AI concept-art banner ───────────────────────────────────────── */
+/* Sits on every piece of character art. The parent must be positioned;
+   pointer-events:none keeps click-through for lightboxes + card links. */
+.ai-banner {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 4;
+  padding: 5px 8px;
+  font-family: var(--font-body); font-size: .54rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .12em; line-height: 1.35;
+  text-align: center; text-wrap: balance;
+  color: #1b1305;
+  background: repeating-linear-gradient(45deg, #e3ad33 0 9px, #d29d24 9px 18px);
+  border-bottom: 1px solid rgba(0,0,0,.5);
+  box-shadow: 0 2px 10px rgba(0,0,0,.45);
+  pointer-events: none;
+}
+.ai-banner b { font-weight: 800; letter-spacing: .16em; }
+.ai-banner::before { content: "\26A0"; margin-right: .45em; font-weight: 700; }
+/* larger art can carry a slightly bigger bar */
+.chero__art .ai-banner, .lumen__art .ai-banner { font-size: .6rem; padding: 7px 10px; }
+/* clear the per-class accent rule that caps each roster card */
+.ccard .ai-banner { top: 4px; }
 
 /* ── Misc ────────────────────────────────────────────────────────── */
 .badge {

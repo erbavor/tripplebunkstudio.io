@@ -1,7 +1,7 @@
-# Tripple Bunk Studios — Website
+# Tripple Bunk Studios: Website
 
 Marketing site for **Tripple Bunk Studios** and its two games, **Lord of the Halo**
-and **Re in AAA Video Game**. Static HTML/CSS/JS — no build step — designed to be
+and **Re in AAA Video Game**. Static HTML/CSS/JS, no build step, designed to be
 served from **GitHub Pages** behind a **Cloudflare** custom domain.
 
 ## Structure
@@ -59,7 +59,7 @@ python3 -m http.server 8080
    branch* → Branch = `main` / `/ (root)` → Save.
 3. **Custom domain:** the `CNAME` file already sets `tripplebunkstudios.com`. In
    *Settings → Pages → Custom domain* confirm it shows `tripplebunkstudios.com`.
-4. **Cloudflare DNS** (for the apex domain) — in your Cloudflare zone add:
+4. **Cloudflare DNS** (for the apex domain): in your Cloudflare zone add:
    - `A   @  185.199.108.153`
    - `A   @  185.199.109.153`
    - `A   @  185.199.110.153`
@@ -74,7 +74,7 @@ python3 -m http.server 8080
 
 - **Re in AAA Video Game** uses real screenshots exported from the UE5 project
   (`keyart`, `street`, derived detail crops, splash). Replace any in `assets/img/re/`
-  with newer captures using the same filenames — no markup changes needed.
+  with newer captures using the same filenames, no markup changes needed.
 - **Lord of the Halo** has no rendered marketing art yet, so its visuals are
   CSS/SVG built in the game's own gold aesthetic, using the game's `rpg-awesome`
   icon font and `Cinzel`/`Jost` fonts. Drop real screenshots into
