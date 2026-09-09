@@ -21,7 +21,8 @@ served from **GitHub Pages** behind a **Cloudflare** custom domain.
     ├── js/    main.js (shared) · loth.js
     ├── fonts/ Cinzel.ttf · Jost.ttf            (shared with the actual game UI)
     ├── vendor/rpg-awesome/                     (fantasy icon font, from the game)
-    └── img/   loth/ (SVG crest) · re/ (real in-game screenshots) · studio/
+    └── img/   loth/ (crest · classes · lumen-nati · campaign · forge)
+               re/ (real in-game screenshots) · studio/
 ```
 
 ### Theming
@@ -75,10 +76,20 @@ python3 -m http.server 8080
 - **Re in AAA Video Game** uses real screenshots exported from the UE5 project
   (`keyart`, `street`, derived detail crops, splash). Replace any in `assets/img/re/`
   with newer captures using the same filenames, no markup changes needed.
-- **Lord of the Halo** has no rendered marketing art yet, so its visuals are
-  CSS/SVG built in the game's own gold aesthetic, using the game's `rpg-awesome`
-  icon font and `Cinzel`/`Jost` fonts. Drop real screenshots into
-  `assets/img/loth/` and wire them into the hero / map tiles when available.
+- **Lord of the Halo** art lives under `assets/img/loth/`:
+  - `classes/` and `lumen-nati/` - character concept art
+  - `classes/characters/` - current named-character exports from the Obsidian vault;
+    see the [class artwork review](docs/class-art-review.md) and
+    [source manifest](docs/class-art-manifest.json) for all 15 variants and regeneration instructions
+  - `campaign/` - campaign key art (hero + the 4-up gallery in the `#campaign` section)
+  - `forge/menu.jpg` - a **real in-game capture** of the main menu, used in `#forge`
+  - `crest.svg`, `painting.jpg` - the crest and Marvalee's oil painting
+  Map tiles are still CSS gradients (`.art-*` in `loth.css`); drop real screenshots
+  in and wire them into the map tiles when available.
+- **AI disclosure:** every AI-generated image carries an
+  `<span class="ai-banner">` inside its figure. Real captures (the Forge menu shot,
+  everything in `assets/img/re/`) deliberately do not. If you add art, add the
+  banner unless it is a genuine screenshot or human-made work.
 - Copy was written to avoid any third-party franchise IP. Map names and feature
   text are original.
 

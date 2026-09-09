@@ -1,0 +1,893 @@
+{
+  "reviewed": "2026-09-09",
+  "source_priority": "Current Lore/charcterBriefs overlays and named Characters sheets supersede generic commission briefs. Witch uses Nanshe Nunki directly.",
+  "classes": [
+    {
+      "class_page": "class-barbarian.html",
+      "character": "Kara",
+      "brief": "Female Barbarian",
+      "character_sheet": "Characters/Kara.md",
+      "design": "Kara is a Valkyrie-blessed warrior with sun-weathered tan skin, loose curly red hair and dark tattoos. A fur mantle, leather wraps and bone ornaments frame her powerful silhouette. She carries one long-hafted, double-bitted greataxe.",
+      "portrait": {
+        "file": "barbarian-portrait.webp",
+        "source": "Pictures/Kara/Pasted image 20260810144213.png",
+        "source_sha256": "da6bddd127e03af61ef210c418e6e8bb021952a867bd31f339b8f2cba2e75bfc",
+        "crop": [
+          0.768,
+          0.045,
+          0.99,
+          0.35
+        ],
+        "alt": "Kara, Kara is a Valkyrie-blessed warrior with sun-weathered tan skin, loose curly red hair and dark tattoos"
+      },
+      "gallery": [
+        {
+          "file": "barbarian-turnaround.webp",
+          "source": "Pictures/Kara/Pasted image 20260810144213.png",
+          "source_sha256": "da6bddd127e03af61ef210c418e6e8bb021952a867bd31f339b8f2cba2e75bfc",
+          "crop": [
+            0.17,
+            0.035,
+            0.76,
+            0.755
+          ],
+          "alt": "Kara: red-haired turnaround",
+          "caption": "Red-haired turnaround"
+        },
+        {
+          "file": "barbarian-axe.webp",
+          "source": "Pictures/Kara/Pasted image 20260810144213.png",
+          "source_sha256": "da6bddd127e03af61ef210c418e6e8bb021952a867bd31f339b8f2cba2e75bfc",
+          "crop": [
+            0.009,
+            0.699,
+            0.173,
+            0.949
+          ],
+          "alt": "Kara: double-bitted greataxe",
+          "caption": "Double-bitted greataxe"
+        },
+        {
+          "file": "barbarian-details.webp",
+          "source": "Pictures/Kara/Pasted image 20260810144213.png",
+          "source_sha256": "da6bddd127e03af61ef210c418e6e8bb021952a867bd31f339b8f2cba2e75bfc",
+          "crop": [
+            0.18,
+            0.77,
+            0.756,
+            0.95
+          ],
+          "alt": "Kara: leather, fur and tattoos",
+          "caption": "Leather, fur and tattoos"
+        }
+      ]
+    },
+    {
+      "class_page": "class-barbarian-male.html",
+      "character": "Njord",
+      "brief": "Male Barbarian",
+      "character_sheet": "Characters/Njord.md",
+      "design": "Njord is a heavily muscled, tattooed barbarian with long dirty-blond hair, thin braids and light stubble. Fur, leather, a chain harness and red hip drapes form his armour. He fights with a single-hand battle axe in each hand.",
+      "portrait": {
+        "file": "barbarian-male-portrait.webp",
+        "source": "Pictures/Njord/ChatGPT Image Jul 1, 2026, 01_13_04 PM.png",
+        "source_sha256": "ad0e573626ff4cd06193c662203c3739d87348a2a03ef340b02637c4da6158fd",
+        "crop": [
+          0.05,
+          0.006,
+          0.288,
+          0.407
+        ],
+        "alt": "Njord, Njord is a heavily muscled, tattooed barbarian with long dirty-blond hair, thin braids and light stubble"
+      },
+      "gallery": [
+        {
+          "file": "barbarian-male-turnaround.webp",
+          "source": "Pictures/Njord/ChatGPT Image Jul 1, 2026, 01_13_04 PM.png",
+          "source_sha256": "ad0e573626ff4cd06193c662203c3739d87348a2a03ef340b02637c4da6158fd",
+          "crop": [
+            0,
+            0,
+            1,
+            0.601
+          ],
+          "alt": "Njord: dirty-blond turnaround",
+          "caption": "Dirty-blond turnaround"
+        },
+        {
+          "file": "barbarian-male-faces.webp",
+          "source": "Pictures/Njord/ChatGPT Image Jul 1, 2026, 01_13_04 PM.png",
+          "source_sha256": "ad0e573626ff4cd06193c662203c3739d87348a2a03ef340b02637c4da6158fd",
+          "crop": [
+            0,
+            0.601,
+            1,
+            1
+          ],
+          "alt": "Njord: face and profile",
+          "caption": "Face and profile"
+        }
+      ]
+    },
+    {
+      "class_page": "class-souls-knight.html",
+      "character": "Yomi no Kenshi",
+      "brief": "Female DS Knight",
+      "character_sheet": "Characters/Yomi no Kenshi.md",
+      "design": "Yomi no Kenshi, Queen of the Underworld, has blonde hair fading to pink at the tips. Her black gown and armoured boots sit beneath a tattered cloak with crimson-pink edges. Red-gem jewellery and a slim black sword complete the design.",
+      "portrait": {
+        "file": "souls-knight-portrait.webp",
+        "source": "Pictures/Yomi no Kenshi/Yomi.png",
+        "source_sha256": "91569bc558f62f836a10a8fc6963f5e4b1d0b921cd625055193520808ea5543d",
+        "crop": [
+          0.159,
+          0.013,
+          0.313,
+          0.27
+        ],
+        "alt": "Yomi no Kenshi, Yomi no Kenshi, Queen of the Underworld, has blonde hair fading to pink at the tips"
+      },
+      "gallery": [
+        {
+          "file": "souls-knight-turnaround.webp",
+          "source": "Pictures/Yomi no Kenshi/Yomi.png",
+          "source_sha256": "91569bc558f62f836a10a8fc6963f5e4b1d0b921cd625055193520808ea5543d",
+          "crop": [
+            0.315,
+            0.003,
+            0.735,
+            0.612
+          ],
+          "alt": "Yomi no Kenshi: cloak on and off",
+          "caption": "Cloak on and off"
+        },
+        {
+          "file": "souls-knight-sword.webp",
+          "source": "Pictures/Yomi no Kenshi/Yomi.png",
+          "source_sha256": "91569bc558f62f836a10a8fc6963f5e4b1d0b921cd625055193520808ea5543d",
+          "crop": [
+            0.738,
+            0.359,
+            0.991,
+            0.748
+          ],
+          "alt": "Yomi no Kenshi: black sword and red-gem jewellery",
+          "caption": "Black sword and red-gem jewellery"
+        },
+        {
+          "file": "souls-knight-poses.webp",
+          "source": "Pictures/Yomi no Kenshi/Yomi.png",
+          "source_sha256": "91569bc558f62f836a10a8fc6963f5e4b1d0b921cd625055193520808ea5543d",
+          "crop": [
+            0.316,
+            0.763,
+            0.732,
+            0.95
+          ],
+          "alt": "Yomi no Kenshi: alternate poses",
+          "caption": "Alternate poses"
+        }
+      ]
+    },
+    {
+      "class_page": "class-souls-knight-male.html",
+      "character": "Rokudō Kensei",
+      "brief": "Male DS Knight",
+      "character_sheet": "Characters/Rokudō Kensei.md",
+      "design": "Rokudō Kensei is a black-haired swordsman clad in near-black layered plate. His tattered cloak has a blood-red underside, and his oversized greatsword is named Shuradachi. The six realms of rebirth shape his identity as the Sword Saint of the Six Paths.",
+      "portrait": {
+        "file": "souls-knight-male-portrait.webp",
+        "source": "Pictures/Rokudō Kensei/Pasted image 20260810154338.png",
+        "source_sha256": "6c930db5e60d4a457ae74150bcc47baefab83f2f778103138fef7812cb48e392",
+        "crop": [
+          0.185,
+          0.027,
+          0.361,
+          0.389
+        ],
+        "alt": "Rokudō Kensei, Rokudō Kensei is a black-haired swordsman clad in near-black layered plate"
+      },
+      "gallery": [
+        {
+          "file": "souls-knight-male-turnaround.webp",
+          "source": "Pictures/Rokudō Kensei/Pasted image 20260810154338.png",
+          "source_sha256": "6c930db5e60d4a457ae74150bcc47baefab83f2f778103138fef7812cb48e392",
+          "crop": [
+            0.378,
+            0.026,
+            0.772,
+            0.544
+          ],
+          "alt": "Rokudō Kensei: armour and cloak turnaround",
+          "caption": "Armour and cloak turnaround"
+        },
+        {
+          "file": "souls-knight-male-sword.webp",
+          "source": "Pictures/Rokudō Kensei/Pasted image 20260810154338.png",
+          "source_sha256": "6c930db5e60d4a457ae74150bcc47baefab83f2f778103138fef7812cb48e392",
+          "crop": [
+            0.782,
+            0.397,
+            0.99,
+            0.983
+          ],
+          "alt": "Rokudō Kensei: shuradachi greatsword",
+          "caption": "Shuradachi greatsword"
+        },
+        {
+          "file": "souls-knight-male-poses.webp",
+          "source": "Pictures/Rokudō Kensei/Pasted image 20260810154338.png",
+          "source_sha256": "6c930db5e60d4a457ae74150bcc47baefab83f2f778103138fef7812cb48e392",
+          "crop": [
+            0.008,
+            0.714,
+            0.662,
+            0.986
+          ],
+          "alt": "Rokudō Kensei: greatsword combat poses",
+          "caption": "Greatsword combat poses"
+        }
+      ]
+    },
+    {
+      "class_page": "class-mage.html",
+      "character": "Tamamo-no-Mae",
+      "brief": "Female Mage",
+      "character_sheet": "Characters/Tamamo-no-Mae.md",
+      "design": "Tamamo-no-Mae is an ancient elf witch with silver-white hair, violet eyes and black-and-gold clothing. Detached bell sleeves, red-gem jewellery and her staff, Kitsune no Hōseki, define the silhouette. Her magic takes the form of violet foxfire, illusions and portals.",
+      "portrait": {
+        "file": "mage-portrait.webp",
+        "source": "Pictures/Tamamo-no-Mae/Pasted image 20260810104557.png",
+        "source_sha256": "19d01905f5d18fdb7a255f0457d73ce4104cbdd62a1de6e4bd34100d5e250528",
+        "crop": [
+          0.42,
+          0.02,
+          0.645,
+          0.245
+        ],
+        "alt": "Tamamo-no-Mae, Tamamo-no-Mae is an ancient elf witch with silver-white hair, violet eyes and black-and-gold clothing"
+      },
+      "gallery": [
+        {
+          "file": "mage-outfit.webp",
+          "source": "Pictures/Tamamo-no-Mae/Pasted image 20260810104557.png",
+          "source_sha256": "19d01905f5d18fdb7a255f0457d73ce4104cbdd62a1de6e4bd34100d5e250528",
+          "crop": [
+            0.19,
+            0.1,
+            0.525,
+            0.785
+          ],
+          "alt": "Tamamo-no-Mae: black-and-gold outfit",
+          "caption": "Black-and-gold outfit"
+        },
+        {
+          "file": "mage-staff.webp",
+          "source": "Pictures/Tamamo-no-Mae/Pasted image 20260810104557.png",
+          "source_sha256": "19d01905f5d18fdb7a255f0457d73ce4104cbdd62a1de6e4bd34100d5e250528",
+          "crop": [
+            0.823,
+            0.365,
+            0.985,
+            0.77
+          ],
+          "alt": "Tamamo-no-Mae: kitsune no hōseki staff",
+          "caption": "Kitsune no Hōseki staff"
+        },
+        {
+          "file": "mage-magic.webp",
+          "source": "Pictures/Tamamo-no-Mae/Pasted image 20260810104557.png",
+          "source_sha256": "19d01905f5d18fdb7a255f0457d73ce4104cbdd62a1de6e4bd34100d5e250528",
+          "crop": [
+            0.015,
+            0.473,
+            0.186,
+            0.883
+          ],
+          "alt": "Tamamo-no-Mae: foxfire, illusions and portals",
+          "caption": "Foxfire, illusions and portals"
+        }
+      ]
+    },
+    {
+      "class_page": "class-mage-male.html",
+      "character": "Ganja the Grey",
+      "brief": "Male Mage",
+      "character_sheet": "Characters/Ganja the Grey.md",
+      "design": "Ganja the Grey is a 32-year-old fire wanderer with grey-white hair and beard beneath a wide-brimmed pointed hat. His near-black coat carries ember-orange embroidery. The smouldering Staff of Emberroot and an enchanted peace pipe are his magical focuses.",
+      "portrait": {
+        "file": "mage-male-portrait.webp",
+        "source": "Pictures/Ganja the Grey/Pasted image 20260810114945.png",
+        "source_sha256": "1d0d0f63de120bb0ed864043a56cae8ae3dc968b0bcece449511dfc363596548",
+        "crop": [
+          0.768,
+          0.028,
+          0.99,
+          0.482
+        ],
+        "alt": "Ganja the Grey, Ganja the Grey is a 32-year-old fire wanderer with grey-white hair and beard beneath a wide-brimmed pointed hat"
+      },
+      "gallery": [
+        {
+          "file": "mage-male-turnaround.webp",
+          "source": "Pictures/Ganja the Grey/Pasted image 20260810114945.png",
+          "source_sha256": "1d0d0f63de120bb0ed864043a56cae8ae3dc968b0bcece449511dfc363596548",
+          "crop": [
+            0.366,
+            0.034,
+            0.763,
+            0.626
+          ],
+          "alt": "Ganja the Grey: hat and ember-trimmed coat",
+          "caption": "Hat and ember-trimmed coat"
+        },
+        {
+          "file": "mage-male-focus.webp",
+          "source": "Pictures/Ganja the Grey/Pasted image 20260810114945.png",
+          "source_sha256": "1d0d0f63de120bb0ed864043a56cae8ae3dc968b0bcece449511dfc363596548",
+          "crop": [
+            0.009,
+            0.643,
+            0.225,
+            0.918
+          ],
+          "alt": "Ganja the Grey: emberroot staff and peace pipe",
+          "caption": "Emberroot staff and peace pipe"
+        },
+        {
+          "file": "mage-male-magic.webp",
+          "source": "Pictures/Ganja the Grey/Pasted image 20260810114945.png",
+          "source_sha256": "1d0d0f63de120bb0ed864043a56cae8ae3dc968b0bcece449511dfc363596548",
+          "crop": [
+            0.23,
+            0.653,
+            0.988,
+            0.952
+          ],
+          "alt": "Ganja the Grey: fire casting and spell effects",
+          "caption": "Fire casting and spell effects"
+        }
+      ]
+    },
+    {
+      "class_page": "class-paladin.html",
+      "character": "Beatrice",
+      "brief": "Female Paladin",
+      "character_sheet": "Characters/Beatrice.md",
+      "design": "Beatrice is a blindfolded oath-knight with long blonde hair, silver-white plate and a white bodysuit. Gold cross chains drape across her armour. Her primary design pairs the dark blindfold with a greatsword nearly as tall as she is.",
+      "portrait": {
+        "file": "paladin-portrait.webp",
+        "source": "Pictures/Beatrice/Palidin2.png",
+        "source_sha256": "d54757e051aeb040e112f17652117d86b57a376fd39dda5f8b31cd8903704613",
+        "crop": [
+          0.075,
+          0.039,
+          0.261,
+          0.222
+        ],
+        "alt": "Beatrice, Beatrice is a blindfolded oath-knight with long blonde hair, silver-white plate and a white bodysuit"
+      },
+      "gallery": [
+        {
+          "file": "paladin-turnaround.webp",
+          "source": "Pictures/Beatrice/Palidin2.png",
+          "source_sha256": "d54757e051aeb040e112f17652117d86b57a376fd39dda5f8b31cd8903704613",
+          "crop": [
+            0,
+            0,
+            1,
+            0.469
+          ],
+          "alt": "Beatrice: silver-armour turnaround",
+          "caption": "Silver-armour turnaround"
+        },
+        {
+          "file": "paladin-poses.webp",
+          "source": "Pictures/Beatrice/Palidin2.png",
+          "source_sha256": "d54757e051aeb040e112f17652117d86b57a376fd39dda5f8b31cd8903704613",
+          "crop": [
+            0,
+            0.476,
+            1,
+            0.7
+          ],
+          "alt": "Beatrice: greatsword action poses",
+          "caption": "Greatsword action poses"
+        },
+        {
+          "file": "paladin-details.webp",
+          "source": "Pictures/Beatrice/Palidin2.png",
+          "source_sha256": "d54757e051aeb040e112f17652117d86b57a376fd39dda5f8b31cd8903704613",
+          "crop": [
+            0,
+            0.704,
+            1,
+            1
+          ],
+          "alt": "Beatrice: blindfold, materials and greatsword",
+          "caption": "Blindfold, materials and greatsword"
+        }
+      ]
+    },
+    {
+      "class_page": "class-paladin-male.html",
+      "character": "Dante",
+      "brief": "Male Paladin",
+      "character_sheet": "Characters/Dante.md",
+      "design": "Dante wears engraved blackened-silver plate over a white tabard marked with a black cross. Blond hair, a severe expression and a long black cloak give him a nocturnal crusader silhouette. He carries a straight sword and a tall kite shield.",
+      "portrait": {
+        "file": "paladin-male-portrait.webp",
+        "source": "Pictures/Dante/Pasted image 20260811071345.png",
+        "source_sha256": "202737dad795673bfb5d66df98bbee2ac9bdfb811b9800f915398c987f6fb3fe",
+        "crop": [
+          0.183,
+          0.027,
+          0.346,
+          0.35
+        ],
+        "alt": "Dante, Dante wears engraved blackened-silver plate over a white tabard marked with a black cross"
+      },
+      "gallery": [
+        {
+          "file": "paladin-male-turnaround.webp",
+          "source": "Pictures/Dante/Pasted image 20260811071345.png",
+          "source_sha256": "202737dad795673bfb5d66df98bbee2ac9bdfb811b9800f915398c987f6fb3fe",
+          "crop": [
+            0.182,
+            0.017,
+            0.807,
+            0.683
+          ],
+          "alt": "Dante: blackened-silver armour",
+          "caption": "Blackened-silver armour"
+        },
+        {
+          "file": "paladin-male-weapons.webp",
+          "source": "Pictures/Dante/Pasted image 20260811071345.png",
+          "source_sha256": "202737dad795673bfb5d66df98bbee2ac9bdfb811b9800f915398c987f6fb3fe",
+          "crop": [
+            0.007,
+            0.563,
+            0.18,
+            0.984
+          ],
+          "alt": "Dante: sword and kite shield",
+          "caption": "Sword and kite shield"
+        },
+        {
+          "file": "paladin-male-poses.webp",
+          "source": "Pictures/Dante/Pasted image 20260811071345.png",
+          "source_sha256": "202737dad795673bfb5d66df98bbee2ac9bdfb811b9800f915398c987f6fb3fe",
+          "crop": [
+            0.183,
+            0.685,
+            0.801,
+            0.984
+          ],
+          "alt": "Dante: sword-and-shield poses",
+          "caption": "Sword-and-shield poses"
+        }
+      ]
+    },
+    {
+      "class_page": "class-demon-hunter.html",
+      "character": "La Sirene",
+      "brief": "Female Demon Hunter",
+      "character_sheet": "Characters/La Sirene.md",
+      "design": "La Sirene is made of translucent, glowing blue slime, with cyan eyes and long dripping slime braids. A delicate silver filigree harness follows her liquid form. She wields two dark-metal hand crossbows set with luminous blue crystals.",
+      "portrait": {
+        "file": "demon-hunter-portrait.webp",
+        "source": "Pictures/La Sirene/DemonHunter.png",
+        "source_sha256": "b18a4ab912e48e66db1184ff2aa7aa7f32199749f412734e21c44e1a9bcb8c21",
+        "crop": [
+          0.348,
+          0.05,
+          0.525,
+          0.3
+        ],
+        "alt": "La Sirene, La Sirene is made of translucent, glowing blue slime, with cyan eyes and long dripping slime braids"
+      },
+      "gallery": [
+        {
+          "file": "demon-hunter-turnaround.webp",
+          "source": "Pictures/La Sirene/DemonHunter.png",
+          "source_sha256": "b18a4ab912e48e66db1184ff2aa7aa7f32199749f412734e21c44e1a9bcb8c21",
+          "crop": [
+            0,
+            0.03,
+            1,
+            0.504
+          ],
+          "alt": "La Sirene: blue-slime turnaround",
+          "caption": "Blue-slime turnaround"
+        },
+        {
+          "file": "demon-hunter-details.webp",
+          "source": "Pictures/La Sirene/DemonHunter.png",
+          "source_sha256": "b18a4ab912e48e66db1184ff2aa7aa7f32199749f412734e21c44e1a9bcb8c21",
+          "crop": [
+            0.01,
+            0.508,
+            0.986,
+            0.918
+          ],
+          "alt": "La Sirene: slime, braids and crystal crossbows",
+          "caption": "Slime, braids and crystal crossbows"
+        },
+        {
+          "file": "demon-hunter-forms.webp",
+          "source": "Pictures/La Sirene/DemonHunter2.png",
+          "source_sha256": "a27f75633e4030b63256ccd0b2a64c841b42cb2218d584f2f88d2bd08e2f8a97",
+          "crop": [
+            0.004,
+            0.005,
+            0.99,
+            0.977
+          ],
+          "alt": "La Sirene: slime transformation studies",
+          "caption": "Slime transformation studies"
+        }
+      ]
+    },
+    {
+      "class_page": "class-demon-hunter-male.html",
+      "character": "Cudjo Slym",
+      "brief": "Male Demon Hunter",
+      "character_sheet": "Characters/Cudjo Slym.md",
+      "design": "Cudjo Slym has a dark-skinned human form with long black locs and open black filigree armour, edged with blue droplets. His pact transforms him into a glowing blue slime humanoid and then a condensed slime body. Both forms use dual crystal hand crossbows.",
+      "portrait": {
+        "file": "demon-hunter-male-portrait.webp",
+        "source": "Pictures/Cudjo Slym/Pasted image 20260810111927.png",
+        "source_sha256": "3e6d0bfe9884712ab3aad517b2559569e5f059ba97a2d1e482b608213d287997",
+        "crop": [
+          0.013,
+          0.421,
+          0.194,
+          0.59
+        ],
+        "alt": "Cudjo Slym, Cudjo Slym has a dark-skinned human form with long black locs and open black filigree armour, edged with blue droplets"
+      },
+      "gallery": [
+        {
+          "file": "demon-hunter-male-human.webp",
+          "source": "Pictures/Cudjo Slym/Pasted image 20260810111927.png",
+          "source_sha256": "3e6d0bfe9884712ab3aad517b2559569e5f059ba97a2d1e482b608213d287997",
+          "crop": [
+            0.005,
+            0.03,
+            0.992,
+            0.411
+          ],
+          "alt": "Cudjo Slym: human form and dual crossbows",
+          "caption": "Human form and dual crossbows"
+        },
+        {
+          "file": "demon-hunter-male-slime.webp",
+          "source": "Pictures/Cudjo Slym/Pasted image 20260810091142.png",
+          "source_sha256": "e28c8706de23ed42bb17e4a733bbb8f96e97273e5edc9b5e634fe28e9d2731bf",
+          "crop": [
+            0.005,
+            0.028,
+            0.992,
+            0.743
+          ],
+          "alt": "Cudjo Slym: blue-slime form and transformation",
+          "caption": "Blue-slime form and transformation"
+        },
+        {
+          "file": "demon-hunter-male-transformation.webp",
+          "source": "Pictures/Cudjo Slym/Pasted image 20260810111927.png",
+          "source_sha256": "3e6d0bfe9884712ab3aad517b2559569e5f059ba97a2d1e482b608213d287997",
+          "crop": [
+            0.009,
+            0.616,
+            0.986,
+            0.761
+          ],
+          "alt": "Cudjo Slym: seven-stage transformation",
+          "caption": "Seven-stage transformation"
+        }
+      ]
+    },
+    {
+      "class_page": "class-druid.html",
+      "character": "Cyrus Oakenmind",
+      "brief": "Male Druid",
+      "character_sheet": "Characters/Cyrus Oakenmind.md",
+      "design": "Cyrus Oakenmind is a weathered druid with tangled dirty-blond hair, a full beard and dark tattoos beneath a mantle of leaves and moss. His gnarled staff holds a glowing green crystal. His design includes human, werewolf and bestial-rampage forms, with green nature magic and a spectral wolf ward.",
+      "portrait": {
+        "file": "druid-portrait.webp",
+        "source": "Pictures/Cyrus Oakenmind/Pasted image 20260811070426.png",
+        "source_sha256": "ab4bfb7867f75e133be98bda382890c09117b5811eeedb6d54479c06e882c74e",
+        "crop": [
+          0.238,
+          0.058,
+          0.397,
+          0.405
+        ],
+        "alt": "Cyrus Oakenmind, Cyrus Oakenmind is a weathered druid with tangled dirty-blond hair, a full beard and dark tattoos beneath a mantle of leaves and moss"
+      },
+      "gallery": [
+        {
+          "file": "druid-human.webp",
+          "source": "Pictures/Cyrus Oakenmind/Pasted image 20260811070426.png",
+          "source_sha256": "ab4bfb7867f75e133be98bda382890c09117b5811eeedb6d54479c06e882c74e",
+          "crop": [
+            0.239,
+            0.026,
+            0.759,
+            0.511
+          ],
+          "alt": "Cyrus Oakenmind: human-form turnaround",
+          "caption": "Human-form turnaround"
+        },
+        {
+          "file": "druid-forms.webp",
+          "source": "Pictures/Cyrus Oakenmind/Pasted image 20260811070426.png",
+          "source_sha256": "ab4bfb7867f75e133be98bda382890c09117b5811eeedb6d54479c06e882c74e",
+          "crop": [
+            0.764,
+            0.023,
+            0.99,
+            0.756
+          ],
+          "alt": "Cyrus Oakenmind: human, werewolf and bestial rampage",
+          "caption": "Human, werewolf and bestial rampage"
+        },
+        {
+          "file": "druid-magic.webp",
+          "source": "Pictures/Cyrus Oakenmind/Pasted image 20260811070426.png",
+          "source_sha256": "ab4bfb7867f75e133be98bda382890c09117b5811eeedb6d54479c06e882c74e",
+          "crop": [
+            0.006,
+            0.754,
+            0.24,
+            0.921
+          ],
+          "alt": "Cyrus Oakenmind: nature magic and spectral wolf",
+          "caption": "Nature magic and spectral wolf"
+        }
+      ]
+    },
+    {
+      "class_page": "class-vampire-necromancer.html",
+      "character": "Lilith",
+      "brief": "Female Vampire Necromancer",
+      "character_sheet": "Characters/Lilith.md",
+      "design": "Lilith is a deep-brown-skinned demoness with voluminous curly black hair, swept-back black horns and magenta bat wings. A glossy black-violet bodysuit and red-gem jewellery frame her silhouette. Her long, spade-tipped tail channels forbidden pink-violet flame.",
+      "portrait": {
+        "file": "vampire-necromancer-portrait.webp",
+        "source": "Pictures/Lilith/Pasted image 20260810085537.png",
+        "source_sha256": "8a1684e0c1ba8f5316e7b3a8977f44ab0626fa210fa005abf66a24ccdc38d052",
+        "crop": [
+          0.165,
+          0.076,
+          0.35,
+          0.385
+        ],
+        "alt": "Lilith, Lilith is a deep-brown-skinned demoness with voluminous curly black hair, swept-back black horns and magenta bat wings"
+      },
+      "gallery": [
+        {
+          "file": "vampire-necromancer-turnaround.webp",
+          "source": "Pictures/Lilith/Pasted image 20260810085537.png",
+          "source_sha256": "8a1684e0c1ba8f5316e7b3a8977f44ab0626fa210fa005abf66a24ccdc38d052",
+          "crop": [
+            0.11,
+            0.072,
+            0.745,
+            0.569
+          ],
+          "alt": "Lilith: horns, wings and tail",
+          "caption": "Horns, wings and tail"
+        },
+        {
+          "file": "vampire-necromancer-flame.webp",
+          "source": "Pictures/Lilith/Pasted image 20260810085537.png",
+          "source_sha256": "8a1684e0c1ba8f5316e7b3a8977f44ab0626fa210fa005abf66a24ccdc38d052",
+          "crop": [
+            0.015,
+            0.594,
+            0.758,
+            0.98
+          ],
+          "alt": "Lilith: forbidden-flame poses",
+          "caption": "Forbidden-flame poses"
+        },
+        {
+          "file": "vampire-necromancer-details.webp",
+          "source": "Pictures/Lilith/Pasted image 20260810085537.png",
+          "source_sha256": "8a1684e0c1ba8f5316e7b3a8977f44ab0626fa210fa005abf66a24ccdc38d052",
+          "crop": [
+            0.747,
+            0.063,
+            0.99,
+            0.468
+          ],
+          "alt": "Lilith: curly hair and red-gem details",
+          "caption": "Curly hair and red-gem details"
+        }
+      ]
+    },
+    {
+      "class_page": "class-ranger.html",
+      "character": "Shekōnáha",
+      "brief": "Female Ranger",
+      "character_sheet": "Characters/Shekōnáha.md",
+      "design": "Shekōnáha, known as Shay, is a small, wiry ranger with deep tan skin and long black hair. Layered black wraps and a cloak carry beadwork, quillwork, bone, feathers and red-and-black woven panels. She carries a light bow and a curved short blade, disappearing into the wind between strikes.",
+      "portrait": {
+        "file": "ranger-portrait.webp",
+        "source": "Pictures/Shekonaha/fdb1504d-dd3f-4bc9-b67c-2fd027bc4ab1.png",
+        "source_sha256": "d2ce557b25e1d5ce0d9183e18823c5cf6ff8f2d247032eaba8872b45db58ae47",
+        "crop": [
+          0.132,
+          0.082,
+          0.293,
+          0.25
+        ],
+        "alt": "Shekōnáha, Shekōnáha, known as Shay, is a small, wiry ranger with deep tan skin and long black hair"
+      },
+      "gallery": [
+        {
+          "file": "ranger-turnaround.webp",
+          "source": "Pictures/Shekonaha/fdb1504d-dd3f-4bc9-b67c-2fd027bc4ab1.png",
+          "source_sha256": "d2ce557b25e1d5ce0d9183e18823c5cf6ff8f2d247032eaba8872b45db58ae47",
+          "crop": [
+            0.335,
+            0.004,
+            0.794,
+            0.35
+          ],
+          "alt": "Shekōnáha: black cloak and woven panels",
+          "caption": "Black cloak and woven panels"
+        },
+        {
+          "file": "ranger-archery.webp",
+          "source": "Pictures/Shekonaha/fdb1504d-dd3f-4bc9-b67c-2fd027bc4ab1.png",
+          "source_sha256": "d2ce557b25e1d5ce0d9183e18823c5cf6ff8f2d247032eaba8872b45db58ae47",
+          "crop": [
+            0.499,
+            0.356,
+            0.994,
+            0.584
+          ],
+          "alt": "Shekōnáha: bow drawn beneath the blood moon",
+          "caption": "Bow drawn beneath the blood moon"
+        },
+        {
+          "file": "ranger-wind.webp",
+          "source": "Pictures/Shekonaha/fdb1504d-dd3f-4bc9-b67c-2fd027bc4ab1.png",
+          "source_sha256": "d2ce557b25e1d5ce0d9183e18823c5cf6ff8f2d247032eaba8872b45db58ae47",
+          "crop": [
+            0.005,
+            0.589,
+            0.994,
+            0.727
+          ],
+          "alt": "Shekōnáha: wind and invisibility studies",
+          "caption": "Wind and invisibility studies"
+        }
+      ]
+    },
+    {
+      "class_page": "class-ranger-male.html",
+      "character": "Pohtakwē",
+      "brief": "Male Ranger",
+      "character_sheet": "Characters/Pohtakwē.md",
+      "design": "Pohtakwē, known as Poe, is a lean ranger with tan skin and long black hair. His near-black cloak and wraps carry beads, quills, bone tokens and a red-and-black woven back panel. A light self bow, feathered arrows and a curved blade accompany his shadow-like invisibility.",
+      "portrait": {
+        "file": "ranger-male-portrait.webp",
+        "source": "Pictures/Pohtakwe/ChatGPT Image Aug 10, 2026, 08_49_48 AM.png",
+        "source_sha256": "68e656e3685fb4f3b006303ba1495fa0bedcb4989052c25c395357f59b139293",
+        "crop": [
+          0.195,
+          0.009,
+          0.364,
+          0.358
+        ],
+        "alt": "Pohtakwē, Pohtakwē, known as Poe, is a lean ranger with tan skin and long black hair"
+      },
+      "gallery": [
+        {
+          "file": "ranger-male-turnaround.webp",
+          "source": "Pictures/Pohtakwe/ChatGPT Image Aug 10, 2026, 08_49_48 AM.png",
+          "source_sha256": "68e656e3685fb4f3b006303ba1495fa0bedcb4989052c25c395357f59b139293",
+          "crop": [
+            0.365,
+            0.021,
+            0.748,
+            0.565
+          ],
+          "alt": "Pohtakwē: black cloak and woven back panel",
+          "caption": "Black cloak and woven back panel"
+        },
+        {
+          "file": "ranger-male-poses.webp",
+          "source": "Pictures/Pohtakwe/ChatGPT Image Aug 10, 2026, 08_49_48 AM.png",
+          "source_sha256": "68e656e3685fb4f3b006303ba1495fa0bedcb4989052c25c395357f59b139293",
+          "crop": [
+            0.006,
+            0.568,
+            0.993,
+            0.75
+          ],
+          "alt": "Pohtakwē: archery and close-combat poses",
+          "caption": "Archery and close-combat poses"
+        },
+        {
+          "file": "ranger-male-wind.webp",
+          "source": "Pictures/Pohtakwe/ChatGPT Image Aug 10, 2026, 08_49_48 AM.png",
+          "source_sha256": "68e656e3685fb4f3b006303ba1495fa0bedcb4989052c25c395357f59b139293",
+          "crop": [
+            0.008,
+            0.752,
+            0.481,
+            0.973
+          ],
+          "alt": "Pohtakwē: invisibility sequence",
+          "caption": "Invisibility sequence"
+        }
+      ]
+    },
+    {
+      "class_page": "class-witch.html",
+      "character": "Nanshe Nunki",
+      "brief": null,
+      "character_sheet": "Characters/Nanshe Nunki.md",
+      "design": "Nanshe Nunki, Witch of the Milky Veil, is a dark elf with deep brown skin, long white-silver hair and amber-gold eyes. Her galaxy gown flows through violet, indigo and cyan starfields, accented by crescent and star jewellery. Her fairy form has iridescent violet wings and a trail of stardust.",
+      "portrait": {
+        "file": "witch-portrait.webp",
+        "source": "Pictures/Nanshe Nunki/ChatGPT Image Aug 7, 2026, 08_17_32 AM.png",
+        "source_sha256": "2e7371c40e0a9ce981a39f9ec9af1a786ae6cb59d85db1be3e6a1dc487ef5894",
+        "crop": [
+          0.615,
+          0.003,
+          0.99,
+          0.425
+        ],
+        "alt": "Nanshe Nunki, Nanshe Nunki, Witch of the Milky Veil, is a dark elf with deep brown skin, long white-silver hair and amber-gold eyes"
+      },
+      "gallery": [
+        {
+          "file": "witch-turnaround.webp",
+          "source": "Pictures/Nanshe Nunki/ChatGPT Image Aug 7, 2026, 08_17_32 AM.png",
+          "source_sha256": "2e7371c40e0a9ce981a39f9ec9af1a786ae6cb59d85db1be3e6a1dc487ef5894",
+          "crop": [
+            0.15,
+            0.053,
+            0.603,
+            0.523
+          ],
+          "alt": "Nanshe Nunki: galaxy-gown turnaround",
+          "caption": "Galaxy-gown turnaround"
+        },
+        {
+          "file": "witch-fairy.webp",
+          "source": "Pictures/Nanshe Nunki/ChatGPT Image Aug 7, 2026, 08_19_44 AM.png",
+          "source_sha256": "e752efd135069e1581328680c1da099858ce459a889ffc1f10922f6644a25f59",
+          "crop": [
+            0.184,
+            0.013,
+            0.986,
+            0.414
+          ],
+          "alt": "Nanshe Nunki: fairy form and starlit wings",
+          "caption": "Fairy form and starlit wings"
+        },
+        {
+          "file": "witch-magic.webp",
+          "source": "Pictures/Nanshe Nunki/22a46c6e-0111-4b04-9082-d7abb28121df.png",
+          "source_sha256": "d15030795e96bda09eca1d5f7ed53806b4b264111b0d9d1c501ab46271219d3f",
+          "crop": [
+            0.678,
+            0.49,
+            0.984,
+            0.92
+          ],
+          "alt": "Nanshe Nunki: astral magic and moon jewellery",
+          "caption": "Astral magic and moon jewellery"
+        }
+      ]
+    }
+  ]
+}
